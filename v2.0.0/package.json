@@ -1,0 +1,24 @@
+{
+  "name": "ecommerce-portal",
+  "version": "2.0.0",
+  "description": "E-Commerce Portal - High-Availability Web Application Demo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ecommerce",
+    "demo",
+    "ansible",
+    "high-availability"
+  ],
+  "author": "IT Operations",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
